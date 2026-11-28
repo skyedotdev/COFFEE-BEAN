@@ -1,2 +1,0 @@
-# COFFEE-BEAN
-beans.
